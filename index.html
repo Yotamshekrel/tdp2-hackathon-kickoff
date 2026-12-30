@@ -80,9 +80,10 @@ p { margin:0; line-height:1.5; }
 .crit h3 { color:#009FDB; font-size:50px; margin-top:40px; }
 .crit .txt { font-size:30px; margin-top:28px; line-height:1.45; }
 
-.team { flex:1; display:flex; flex-direction:column; padding:8px 16px 0; border-left:2px solid #8B8D8A; }
-.team .num { font-size:128px; color:#1D2329; }
-.team .names { font-family:'Noto Sans Hebrew', Arial, sans-serif; font-weight:500; font-size:34px; line-height:1.85; margin-top:28px; }
+.team { flex:1; display:flex; flex-direction:column; padding:0 8px 0 16px; border-left:2px solid #8B8D8A; }
+.team .num { font-size:104px; color:#1D2329; }
+.team .who { font-family:'Noto Sans Hebrew', Arial, sans-serif; font-weight:500; font-size:32px; line-height:1.15; margin-top:18px; }
+.team .who b { font-weight:800; }
 .first { border-left:0px solid #8B8D8A; padding-left:0px; }
 .fragment { opacity:0; }
 .fragment.visible { opacity:1; }
@@ -90,13 +91,11 @@ p { margin:0; line-height:1.5; }
 @keyframes drop { from { transform:translateY(-160px); opacity:0; } to { transform:translateY(0px); opacity:1; } }
 .drop { animation:drop 700ms cubic-bezier(.2,.8,.2,1) both; }
 
-.tools { display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px; margin-top:auto; }
-.tool { box-sizing:border-box; background:#14171B; color:#E7E6DE; border:6px solid #14171B; border-radius:16px; padding:20px 36px; display:flex; flex-direction:column; }
+.tools { display:grid; grid-template-columns:1fr 1fr 1fr; gap:28px; margin-top:auto; }
+.tool { box-sizing:border-box; background:#14171B; color:#E7E6DE; border:6px solid #14171B; border-radius:16px; padding:44px 36px; display:flex; flex-direction:column; }
 .tool h3 { font-size:60px; }
 .tool .txt { font-size:32px; margin-top:12px; }
-.more { grid-column:1 / -1; flex-direction:row; align-items:center; gap:28px; padding:14px 36px; background:#009FDB; color:#14171B; border-style:dashed; }
-.more h3 { font-size:48px; }
-.more .txt { margin-top:0; }
+.more { background:#009FDB; color:#14171B; border-style:dashed; }
 
 /* slide number, bottom right */
 .page { position:absolute; left:1672px; bottom:56px; width:120px; font-family:'Noto Sans Hebrew', Arial, sans-serif; font-size:30px; font-weight:800; line-height:1.2; text-align:right; color:#14171B; }
@@ -133,7 +132,7 @@ p { margin:0; line-height:1.5; }
 <p class="lead" style="margin-top:28px; font-weight:400">Airport City, exactly one week from today</p>
 <div class="cols">
 <div class="col fact first" style="flex:1.35"><p class="num">27 Jan</p><p class="small">Wednesday, 09:00 to 18:00</p></div>
-<div class="col fact"><p class="num">30</p><p class="small">TDP participants</p></div>
+<div class="col fact"><p class="num">29</p><p class="small">TDP participants</p></div>
 <div class="col fact"><p class="num">7</p><p class="small">teams</p></div>
 <div class="col fact"><p class="num">2</p><p class="small">generations</p></div>
 </div>
@@ -160,7 +159,6 @@ p { margin:0; line-height:1.5; }
 <div class="tool"><h3>CODEX</h3><p class="txt">Coding agent</p></div>
 <div class="tool"><h3>GITHUB COPILOT</h3><p class="txt">AI pair programmer</p></div>
 <div class="tool"><h3>SPEC KIT</h3><p class="txt">Spec-driven development</p></div>
-<div class="tool"><h3>OPENSPEC</h3><p class="txt">Spec-driven development</p></div>
 <div class="tool"><h3>VS CODE AGENTS</h3><p class="txt">Agents in your editor</p></div>
 <div class="tool more"><h3>AND MORE</h3><p class="txt">Try something new</p></div>
 </div>
@@ -342,14 +340,14 @@ p { margin:0; line-height:1.5; }
 <section id="teams" class="cream" lang="en" data-transition="fade">
 <p class="eyebrow">07 / TEAMS</p>
 <h2>MEET YOUR TEAM</h2>
-<div class="cols" style="margin-bottom:60px">
-<div class="team first fragment" data-fragment-index="1"><p class="num">1</p><p class="names">[Full name]<br>[Full name]<br>[Full name]<br>[Full name]</p></div>
-<div class="team fragment" data-fragment-index="2"><p class="num">2</p><p class="names">[Full name]<br>[Full name]<br>[Full name]<br>[Full name]</p></div>
-<div class="team fragment" data-fragment-index="3"><p class="num">3</p><p class="names">[Full name]<br>[Full name]<br>[Full name]<br>[Full name]</p></div>
-<div class="team fragment" data-fragment-index="4"><p class="num">4</p><p class="names">[Full name]<br>[Full name]<br>[Full name]<br>[Full name]</p></div>
-<div class="team fragment" data-fragment-index="5"><p class="num">5</p><p class="names">[Full name]<br>[Full name]<br>[Full name]<br>[Full name]</p></div>
-<div class="team fragment" data-fragment-index="6"><p class="num">6</p><p class="names">[Full name]<br>[Full name]<br>[Full name]<br>[Full name]<br>[Full name]</p></div>
-<div class="team fragment" data-fragment-index="7"><p class="num">7</p><p class="names">[Full name]<br>[Full name]<br>[Full name]<br>[Full name]<br>[Full name]</p></div>
+<div class="cols">
+<div class="team first fragment" data-fragment-index="1"><p class="num">1</p><p class="who"><b>Shon</b><br>Salomonovitch</p><p class="who"><b>Ofek</b><br>Roodich</p><p class="who"><b>Nadav</b><br>Goldart</p><p class="who"><b>Maya</b><br>Ben Zeev</p><p class="who"><b>Aviad</b><br>Alon</p></div>
+<div class="team fragment" data-fragment-index="2"><p class="num">2</p><p class="who"><b>Yovel</b><br>Cohen</p><p class="who"><b>Dana</b><br>Bakshe</p><p class="who"><b>Dvir</b><br>Sarig</p><p class="who"><b>Amit</b><br>Stein</p><p class="who"><b>Yehonatan</b><br>Segev</p></div>
+<div class="team fragment" data-fragment-index="3"><p class="num">3</p><p class="who"><b>Shay</b><br>Gabay</p><p class="who"><b>Gal</b><br>Patel</p><p class="who"><b>Itay</b><br>Aharoni</p><p class="who"><b>Hadar</b><br>Ashkenazi</p></div>
+<div class="team fragment" data-fragment-index="4"><p class="num">4</p><p class="who"><b>Ben</b><br>Hanover</p><p class="who"><b>Eilon</b><br>Asraf</p><p class="who"><b>Yair</b><br>Fabri</p><p class="who"><b>Eshel</b><br>Vardi</p></div>
+<div class="team fragment" data-fragment-index="5"><p class="num">5</p><p class="who"><b>Ayoub</b><br>Salameh</p><p class="who"><b>Ofir</b><br>Peled</p><p class="who"><b>Yaara</b><br>Alkalay</p><p class="who"><b>Eden</b><br>Buky</p></div>
+<div class="team fragment" data-fragment-index="6"><p class="num">6</p><p class="who"><b>Alina</b><br>Dronov</p><p class="who"><b>San</b><br>Haviv</p><p class="who"><b>Mor</b><br>Aviv</p><p class="who"><b>Ilee</b><br>Levanon</p></div>
+<div class="team fragment" data-fragment-index="7"><p class="num">7</p><p class="who"><b>Mohammad</b><br>Younis</p><p class="who"><b>Ido</b><br>Ziv</p><p class="who"><b>Hadar</b><br>Levi</p></div>
 </div>
 <p class="brand"><b>TDP²</b>HACKATHON2027</p>
 <div class="page"></div>
