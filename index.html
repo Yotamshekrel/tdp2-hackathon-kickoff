@@ -71,7 +71,7 @@ p { margin:0; line-height:1.5; }
 .ask .txt { font-size:34px; margin-top:14px; }
 
 .tcol { flex:1; display:flex; flex-direction:column; }
-.t { display:flex; align-items:center; gap:36px; border-bottom:2px solid #0B6E94; padding:6px 0; }
+.t { display:flex; align-items:center; gap:36px; border-bottom:2px solid #0B6E94; padding:9px 0; }
 .t .h { font-size:32px; font-weight:700; width:110px; }
 .t .what { font-size:32px; font-weight:600; flex:1; }
 
@@ -90,11 +90,13 @@ p { margin:0; line-height:1.5; }
 @keyframes drop { from { transform:translateY(-160px); opacity:0; } to { transform:translateY(0px); opacity:1; } }
 .drop { animation:drop 700ms cubic-bezier(.2,.8,.2,1) both; }
 
-.tools { display:grid; grid-template-columns:1fr 1fr 1fr; gap:28px; margin-top:auto; }
-.tool { box-sizing:border-box; background:#14171B; color:#E7E6DE; border:6px solid #14171B; border-radius:16px; padding:44px 36px; display:flex; flex-direction:column; }
+.tools { display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px; margin-top:auto; }
+.tool { box-sizing:border-box; background:#14171B; color:#E7E6DE; border:6px solid #14171B; border-radius:16px; padding:20px 36px; display:flex; flex-direction:column; }
 .tool h3 { font-size:60px; }
 .tool .txt { font-size:32px; margin-top:12px; }
-.more { background:#009FDB; color:#14171B; border-style:dashed; }
+.more { grid-column:1 / -1; flex-direction:row; align-items:center; gap:28px; padding:14px 36px; background:#009FDB; color:#14171B; border-style:dashed; }
+.more h3 { font-size:48px; }
+.more .txt { margin-top:0; }
 
 /* slide number, bottom right */
 .page { position:absolute; left:1672px; bottom:56px; width:120px; font-family:'Noto Sans Hebrew', Arial, sans-serif; font-size:30px; font-weight:800; line-height:1.2; text-align:right; color:#14171B; }
@@ -154,6 +156,7 @@ p { margin:0; line-height:1.5; }
 <h2>YOUR TOOL PLAYGROUND</h2>
 <p class="lead" style="margin-top:20px; font-weight:400">A chance to try work tools you don’t get to use every day</p>
 <div class="tools">
+<div class="tool"><h3>CLAUDE CODE</h3><p class="txt">Coding agent</p></div>
 <div class="tool"><h3>CODEX</h3><p class="txt">Coding agent</p></div>
 <div class="tool"><h3>GITHUB COPILOT</h3><p class="txt">AI pair programmer</p></div>
 <div class="tool"><h3>SPEC KIT</h3><p class="txt">Spec-driven development</p></div>
@@ -197,7 +200,7 @@ p { margin:0; line-height:1.5; }
 <h2>RECRUITMENT</h2>
 <p class="lead">How do we assess many candidates when everyone has AI tools?</p>
 <div class="examples fragment" data-fragment-index="1">
-<p class="chip">EXAMPLE SOLUTIONS</p>
+<p class="chip">EXAMPLES</p>
 <div class="rows">
 <div class="row"><x-shape kind="diamond" class="dia"></x-shape><p class="txt">A live task that shows how candidates think</p></div>
 <div class="row"><x-shape kind="diamond" class="dia"></x-shape><p class="txt">A tool that assesses many candidates at once</p></div>
@@ -214,7 +217,7 @@ p { margin:0; line-height:1.5; }
 <h2>MARKETING &amp; PR</h2>
 <p class="lead">How do we raise exposure and spark interest before recruitment even starts?</p>
 <div class="examples fragment" data-fragment-index="1">
-<p class="chip">EXAMPLE SOLUTIONS</p>
+<p class="chip">EXAMPLES</p>
 <div class="rows">
 <div class="row"><x-shape kind="diamond" class="dia"></x-shape><p class="txt">A platform for tech riddles and challenges</p></div>
 <div class="row"><x-shape kind="diamond" class="dia"></x-shape><p class="txt">An interactive experience for candidates</p></div>
@@ -232,7 +235,7 @@ p { margin:0; line-height:1.5; }
 <p class="lead">How do we put all the program’s information in one place, on personal phones and not company laptops?</p>
 <p class="warn">Important: define security and permissions up front</p>
 <div class="examples fragment" data-fragment-index="1">
-<p class="chip">EXAMPLE SOLUTIONS</p>
+<p class="chip">EXAMPLES</p>
 <div class="rows">
 <div class="row"><x-shape kind="diamond" class="dia"></x-shape><p class="txt">A mobile app for schedule, events and activities</p></div>
 <div class="row"><x-shape kind="diamond" class="dia"></x-shape><p class="txt">A bootcamp guide with all the key information</p></div>
@@ -249,7 +252,7 @@ p { margin:0; line-height:1.5; }
 <h2>ALUMNI COMMUNITY</h2>
 <p class="lead">How do we stay in touch with alumni and keep the community active?</p>
 <div class="examples fragment" data-fragment-index="1">
-<p class="chip">EXAMPLE SOLUTIONS</p>
+<p class="chip">EXAMPLES</p>
 <div class="rows">
 <div class="row"><x-shape kind="diamond" class="dia"></x-shape><p class="txt">A platform that connects alumni</p></div>
 <div class="row"><x-shape kind="diamond" class="dia"></x-shape><p class="txt">A hub for sharing knowledge and experience</p></div>
@@ -266,7 +269,7 @@ p { margin:0; line-height:1.5; }
 <h2>TDP PLACEMENT</h2>
 <p class="lead">How can the manager keep track of every TDP’s positions and teams, and use it to plan the next one?</p>
 <div class="examples fragment" data-fragment-index="1">
-<p class="chip">EXAMPLE SOLUTIONS</p>
+<p class="chip">EXAMPLES</p>
 <div class="rows">
 <div class="row"><x-shape kind="diamond" class="dia"></x-shape><p class="txt">A history of every TDP’s positions and teams</p></div>
 <div class="row"><x-shape kind="diamond" class="dia"></x-shape><p class="txt">A tool that helps assign TDPs to new positions</p></div>
@@ -283,7 +286,7 @@ p { margin:0; line-height:1.5; }
 <h2>TECHNICAL COACH</h2>
 <p class="lead">How do we make sure meetings, tasks and onboarding stay on plan?</p>
 <div class="examples fragment" data-fragment-index="1">
-<p class="chip">EXAMPLE SOLUTIONS</p>
+<p class="chip">EXAMPLES</p>
 <div class="rows">
 <div class="row"><x-shape kind="diamond" class="dia"></x-shape><p class="txt">A tracker for technical coach meetings</p></div>
 <div class="row"><x-shape kind="diamond" class="dia"></x-shape><p class="txt">A task board with status and completion times</p></div>
@@ -310,10 +313,9 @@ p { margin:0; line-height:1.5; }
 <p class="eyebrow">05 / SCHEDULE</p>
 <h2>ONE FULL DAY</h2>
 <div class="tcol" style="margin-top:auto; flex:none">
-<div class="t"><p class="h">09:00</p><p class="what">Arrival + refreshments</p></div>
+<div class="t"><p class="h">09:00</p><p class="what">Arrival + light breakfast</p></div>
 <div class="t"><p class="h">09:30</p><p class="what">Opening</p></div>
 <div class="t"><p class="h">09:40</p><p class="what">Team work begins</p></div>
-<div class="t"><p class="h">11:00</p><p class="what">Team work</p></div>
 <div class="t"><p class="h">13:00</p><p class="what">Lunch</p></div>
 <div class="t"><p class="h">14:00</p><p class="what">Work continues</p></div>
 <div class="t"><p class="h">16:00</p><p class="what">Team presentations</p></div>
@@ -368,7 +370,7 @@ p { margin:0; line-height:1.5; }
 </section>
 </main>
 <nav id="bar" aria-label="Slide controls"><button id="prev" aria-label="Previous slide">‹</button><span id="count" aria-live="polite"></span><button id="next" aria-label="Next slide">›</button><button id="notes">Notes (N)</button><button id="full">Full screen (F)</button></nav>
-<script>const NOTES=["<p>Welcome. Today we unveil the hackathon, meet the challenges and the teams, and get to work.<\/p>", "<p>One week from now, on Wednesday January 27, we meet for one full day. Two generations, 2025 and 2026, in seven teams.<\/p>", "<p>Three goals: build a product end to end, practice working with AI and without it, and connect the two generations.<\/p>", "<p>The hackathon is also a chance to get hands-on with work tools that most of us do not get to use day to day. Pick at least one that is new to you.<\/p>", "<p>Everyone gets the same challenge: one process in the program that can be better. Think about the solution, build it, pitch it. At the end of the day each team has 10 minutes: 7 to present and 3 for questions and rating.<\/p>", "<p>A quick look at the six directions. We go through each one next.<\/p>", "<p>How do we assess many candidates when everyone has AI tools? Start with the challenge itself. The next click shows example solutions. They are only examples, to spark ideas.<\/p>", "<p>How do we raise exposure and spark interest before recruitment even starts? Start with the challenge itself. The next click shows example solutions. They are only examples, to spark ideas.<\/p>", "<p>How do we put all the program’s information in one place, on personal phones and not company laptops? Start with the challenge itself. The next click shows example solutions. They are only examples, to spark ideas.<\/p>", "<p>How do we stay in touch with alumni and keep the community active? Start with the challenge itself. The next click shows example solutions. They are only examples, to spark ideas.<\/p>", "<p>How can the manager keep track of every TDP’s positions and teams, and use it to plan the next one? Start with the challenge itself. The next click shows example solutions. They are only examples, to spark ideas.<\/p>", "<p>How do we make sure meetings, tasks and onboarding stay on plan? Start with the challenge itself. The next click shows example solutions. They are only examples, to spark ideas.<\/p>", "<p>The key message: submit your final idea through the event website before January 27. Hackathon day is for building. Request your tokens this week.<\/p>", "<p>Walk through the day. Time to build is short, which is why the final idea is submitted before the event.<\/p>", "<p>Every team is scored on the same five criteria. Come back to them today, when you choose an idea.<\/p>", "<p>Each click reveals one team, from 1 to 7.<\/p>", "<p>You have one hour. Sit with your team and start. Good luck!<\/p>"];
+<script>const NOTES=["<p>Welcome. Today we unveil the hackathon, meet the challenges and the teams, and get to work.<\/p>", "<p>One week from now, on Wednesday January 27, we meet for one full day. Two generations, 2025 and 2026, in seven teams.<\/p>", "<p>Three goals: build a product end to end, practice working with AI and without it, and connect the two generations.<\/p>", "<p>The hackathon is also a chance to get hands-on with work tools that most of us do not get to use day to day. Pick at least one that is new to you.<\/p>", "<p>Everyone gets the same challenge: one process in the program that can be better. Think about the solution, build it, pitch it. At the end of the day each team has 10 minutes: 7 to present and 3 for questions and rating.<\/p>", "<p>A quick look at the six directions. We go through each one next.<\/p>", "<p>How do we assess many candidates when everyone has AI tools? Start with the challenge itself. The next click shows a few examples, just to spark ideas.<\/p>", "<p>How do we raise exposure and spark interest before recruitment even starts? Start with the challenge itself. The next click shows a few examples, just to spark ideas.<\/p>", "<p>How do we put all the program’s information in one place, on personal phones and not company laptops? Start with the challenge itself. The next click shows a few examples, just to spark ideas.<\/p>", "<p>How do we stay in touch with alumni and keep the community active? Start with the challenge itself. The next click shows a few examples, just to spark ideas.<\/p>", "<p>How can the manager keep track of every TDP’s positions and teams, and use it to plan the next one? Start with the challenge itself. The next click shows a few examples, just to spark ideas.<\/p>", "<p>How do we make sure meetings, tasks and onboarding stay on plan? Start with the challenge itself. The next click shows a few examples, just to spark ideas.<\/p>", "<p>The key message: submit your final idea through the event website before January 27. Hackathon day is for building. Request your tokens this week.<\/p>", "<p>Walk through the day. Time to build is short, which is why the final idea is submitted before the event.<\/p>", "<p>Every team is scored on the same five criteria. Come back to them today, when you choose an idea.<\/p>", "<p>Each click reveals one team, from 1 to 7.<\/p>", "<p>You have one hour. Sit with your team and start. Good luck!<\/p>"];
 const stage=document.getElementById('stage'),slides=[...stage.children],bar=document.getElementById('bar'),count=document.getElementById('count');
 let at=0,step=0,win=null,started=Date.now(),timer;
 const steps=s=>Math.max(0,...[...s.querySelectorAll('.fragment')].map(f=>+f.dataset.fragmentIndex||1));
